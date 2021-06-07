@@ -53,6 +53,14 @@ ___
 ```json
 {
   "id": 5 // 해당 이슈 id,
-  "author": "json"
+  "author": "json",
+  "content": "내용"
+}
+```
+
+### 이슈 조회
+```json
+{
+  "id": "json"
 }
 ```
