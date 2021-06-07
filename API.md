@@ -62,3 +62,35 @@ ___
 ```json
 ?id=""&author=""&comment=""&assign=""&state=""
 ```
+
+### 레이블 생성
+```json
+{
+  "title": "제목",
+  "description": "설명",
+  "bg-color": "#ffffff",
+  "color": "#fff",
+}
+```
+
+### 레이블 수정
+```json
+{
+  "title": "제목",
+  "description": "설명",
+  "bg-color": "#ffffff",
+  "color": "#fff",
+}
+```
+
+### 레이블 삭제
+```json
+{
+  id: 5
+}
+```
+
+### 레이블 조회
+```json
+?
+```
