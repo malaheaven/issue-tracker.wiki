@@ -12,3 +12,47 @@ jwt토큰을 발급
 
 ## 로그아웃
 header Authorization Bearer (jwt 토큰)
+
+___ 
+
+## FE API 요구사항 정리
+
+### 이슈 작성
+```json
+{
+  "title": "제목",
+  "content": "내용",
+  "assignees": ["Robin", "Rano", "ZG", "Hong", "Tree", "json"],
+  "author": "json",
+  "labels": ["abc", "cde", "fgh"],
+  "milestone": 10
+}
+```
+
+### 이슈 수정
+```json
+{
+  "title": "제목",
+  "content": "내용",
+  "assignees": ["Robin", "Rano", "ZG", "Hong", "Tree", "json"],
+  "author": "json",
+  "labels": ["abc", "cde", "fgh"],
+  "milestone": 10
+}
+```
+
+### 이슈 상태변경
+```json
+{
+  "ids": [1, 5, 8],
+  "state" : ? // 없어도 토글로 설정해도?
+}
+```
+
+### 이슈 코멘트 작성
+```json
+{
+  "id": 5 // 해당 이슈 id,
+  "author": "json"
+}
+```
