@@ -45,14 +45,14 @@ ___
 ```json
 {
   "ids": [1, 5, 8],
-  "state" : ? // 없어도 토글로 설정해도?
+  "state" : "OPEN | CLOSE"
 }
 ```
 
 ### 이슈 코멘트 작성
 ```json
 {
-  "id": 5 // 해당 이슈 id,
+  "id": 5,
   "author": "json",
   "content": "내용"
 }
@@ -60,7 +60,5 @@ ___
 
 ### 이슈 조회
 ```json
-{
-  "id": "json"
-}
+?id=""&author=""&comment=""&assign=""&state=""
 ```
