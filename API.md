@@ -3,10 +3,12 @@
 url:scope=user:email
 
 ## 로그인
+```json
 {
    "type":"ios", (ios|fe)
    "code":"fjaljfljfljsdlakf"
 }
+```
 
 jwt토큰을 발급
 
