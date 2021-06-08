@@ -1,5 +1,5 @@
 로그인 oauth
-
+client_id:  
 url:scope=user:email
 
 ## 로그인
