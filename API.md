@@ -1,4 +1,4 @@
-로그인 oauth
+로그인 oauth. 
 client_id:  
 url:scope=user:email
 
