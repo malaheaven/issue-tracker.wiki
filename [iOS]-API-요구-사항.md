@@ -97,10 +97,10 @@ issueList [{
 - Send(path or query or header or body 로 특정 이슈 조회)
 
   > 
-  > 1.url path: http://www.naver.com/issue/3 
-  > 2.url query: http://www.naver.com/issue?issueNumber=3 
-  > 3.http패킷 header에 데이터넣어서 보내기 
-  > 4.http패킷 body에 json형식이나 key-value 등 형식으로 데이터 넣어서 보내기 
+  > 1.url path: http://www.naver.com/issue/3  
+  > 2.url query: http://www.naver.com/issue?issueNumber=3  
+  > 3.http패킷 header에 데이터넣어서 보내기  
+  > 4.http패킷 body에 json형식이나 key-value 등 형식으로 데이터 넣어서 보내기  
 
 ```json
 {
