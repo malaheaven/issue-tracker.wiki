@@ -15,6 +15,7 @@ jwt토큰을 발급
 ## 로그아웃
 header Authorization Bearer (jwt 토큰)
 
+
 ___ 
 
 ## FE API 요구사항 정리
