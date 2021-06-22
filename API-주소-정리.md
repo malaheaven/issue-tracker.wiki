@@ -34,7 +34,7 @@
 - 적용된 API
   - 로그인: http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api/user/login
   - 로그아웃: http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api/user/logout
-- swagger api docs(api 상세정보): http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api/
+- swagger api docs(api 상세정보): http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api
 
 - **로빈의 글**
 
@@ -49,7 +49,7 @@
       • 로그아웃: http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api/user/logout
 
   swagger api docs(api 상세정보):
-    http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api/
+    http://ec2-52-79-56-138.ap-northeast-2.compute.amazonaws.com/api
 
   해당 주소에 들어가시면 현재 구현된 상세 api정보를 web에서 간단하게 테스트도 해볼 수 있고, 확인하실 수도 있어요 😄😄😄
   배포된 내용과 swagger api docs의 경우는 내일 한번 더 상세하게 말씀드릴게요 :)
