@@ -1,13 +1,13 @@
-1.먼저 **로그인**을 해주세요 그리고 jwt 토큰을 받아주세요. 
+### 먼저 **로그인**을 해주세요 그리고 jwt 토큰을 받아주세요. 
+- swagger 에서 로그인 test
 
-fe:
-- swagger web에서 가능
+||fe|ios|
+|------|---|---|
+|swagger login|가능|**불가능**|
 
-ios:
-- swagger web에서 **불가능**
-ios는 ios의 앱에서 로그인한 후 받아지는 토큰 값으로 jwt토큰을 등록하면 swagger 테스트를 하실 수 있습니다.
+- ios는 ios의 앱에서 로그인한 후 받아지는 토큰 값으로 jwt토큰을 등록하면 swagger 테스트를 하실 수 있습니다.
 
-2. jwt 토큰 등록  
+### jwt 토큰 등록  
 
 ![image](https://user-images.githubusercontent.com/45054467/122905065-de64e080-d38b-11eb-9e28-9bee5e6fc572.png)
 
