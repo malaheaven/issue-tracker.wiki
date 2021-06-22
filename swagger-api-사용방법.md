@@ -14,7 +14,7 @@
 - jwt 토큰을 보내기 위해 web ui에서 authorization버튼을 눌러주세요
 
 ![image](https://user-images.githubusercontent.com/45054467/122906030-b033d080-d38c-11eb-81d6-e2ba94c89ce7.png)
-- Bearer 작성해주시고 Authorize를 눌러서 토큰을 저장해 두시면 swagger web에서 요청 보내실때마다 header에 자동으로 보내집니다!
+- Bearer 작성해주시고 Authorize를 눌러서 토큰을 저장해 두시면 swagger web에서 api test 하실 때마다 header에 자동으로 보내집니다!
 
 
 
